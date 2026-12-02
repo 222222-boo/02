@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    /* 加入一些圓潤可愛的字體，如果電腦沒有會自動使用微軟正黑體 */
+    font-family: 'Comic Sans MS', 'Varela Round', 'Microsoft JhengHei', sans-serif;
+}
+
+body {
+    /* 亮黃色背景加上復古點點圖案 */
+    background-color: #ffde59; 
+    background-image: radial-gradient(#00000025 2px, transparent 2px);
+    background-size: 20px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.game-container {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    /* 粗黑邊框與硬陰影是靈魂 */
+    border: 4px solid #000;
+    box-shadow: 12px 12px 0px #000;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+h1 { 
+    margin-top: 0; 
+    color: #ff5757; 
+    font-size: 2.2rem;
+    text-shadow: 2px 2px 0px #000;
+    -webkit-text-stroke: 1px black; /* 文字黑邊 */
+}
+
+.subtitle { 
+    color: white; 
+    background-color: #cb6ce6;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 6px 12px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    display: inline-block;
+    transform: rotate(-2deg); /* 稍微傾斜看起來更活潑 */
+    box-shadow: 4px 4px 0px #000;
+}
+
+.input-group {
+    display: flex;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    border: 3px solid #000;
+    border-radius: 8px;
+    outline: none;
+    box-shadow: 4px 4px 0px #000;
+    transition: 0.1s;
+}
+
+/* 輸入框被點擊時的動畫 */
+input:focus { 
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0px #000;
+    background-color: #f0f8ff;
+}
+
+button {
+    padding: 10px 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    background-color: #38b6ff;
+    color: #000;
+    border: 3px solid #000;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 4px 4px 0px #000;
+    transition: 0.1s;
+}
+
+/* 按鈕按下去的物理回饋感 */
+button:active {
+    transform: translate(4px, 4px);
+    box-shadow: 0px 0px 0px #000;
+}
+
+button.secondary { background-color: #ff914d; }
+
+.message {
+    margin: 20px 0;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #000;
+    background: #5ce1e6;
+    padding: 10px;
+    border: 3px solid #000;
+    border-radius: 8px;
+    box-shadow: 4px 4px 0px #000;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.history-container {
+    margin-top: 25px;
+    text-align: left;
+    border-top: 4px dashed #000;
+    padding-top: 15px;
+}
+
+.history-container h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    max-height: 180px;
+    overflow-y: auto;
+    border: 3px solid #000;
+    border-radius: 8px;
+    background: white;
+}
+
+li {
+    padding: 10px 12px;
+    border-bottom: 3px solid #000;
+    background: #fff9e6;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+/* 自訂捲軸讓它也符合塗鴉風 */
+::-webkit-scrollbar { width: 12px; }
+::-webkit-scrollbar-track { border-left: 3px solid #000; background: #fff; }
+::-webkit-scrollbar-thumb { background: #ff5757; border-left: 3px solid #000; border-bottom: 3px solid #000; }
